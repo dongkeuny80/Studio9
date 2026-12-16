@@ -16,7 +16,7 @@ details{margin-top:8px;border-top:1px solid var(--line)}summary{cursor:pointer;f
 #verdict{font-weight:800;padding:9px 12px;border-radius:8px;background:var(--soft);color:#085951}#verdict[data-status=pending]{background:#fff2d8;color:#593b06}
 .result{min-width:0;border:1px solid var(--line);border-radius:10px;padding:14px;overflow-wrap:anywhere}.amount{font-size:clamp(23px,5vw,32px);letter-spacing:-.04em}
 .pending{color:#734e13;font-size:13px}.result dl{margin:7px 0}.result dl div{display:flex;justify-content:space-between;gap:7px;border-top:1px solid var(--line);padding:4px 0;font-size:13px}.result dd{margin:0;text-align:right}
-.guide h2:not(:first-child){margin-top:22px}.guide li{margin-bottom:4px}.faq{margin-top:22px}a{color:#075f57}.links{margin-top:22px}footer{margin-top:13px}
+.guide h2:not(:first-child){margin-top:22px}.guide li{margin-bottom:4px}.faq{margin-top:22px}a{color:#075f57}.links{margin-top:22px}footer{margin-top:13px}.hub-link{margin:22px 0 0;font-size:14px;font-weight:700}.hub-link a{display:inline-block;padding:10px 0}
 [hidden]{display:none!important}
 @media(min-width:700px){.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}.copy{grid-column:1/-1;grid-row:2;justify-content:end}}
 @media(max-width:360px){main{width:calc(100% - 24px)}.fields{gap:7px}.quote .fields{grid-template-columns:1fr}}
